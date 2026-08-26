@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", "Cinzel", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-natural-base: #FDFCF8;
+  --color-natural-surface: #F9F9F4;
+  --color-natural-muted: #F2F2EB;
+  --color-natural-border: #E6E6DA;
+  --color-natural-border-light: #F0F0E8;
+  --color-natural-dark: #2C2C24;
+  --color-natural-text: #3A3A30;
+  --color-natural-text-muted: #707050;
+  --color-natural-text-subtle: #8C8C70;
+  --color-natural-primary: #5A5A40;
+  --color-natural-primary-dark: #4A4A35;
+  --color-natural-accent: #8E8E68;
+}
+
+/* Custom Scrollbars for Natural Tones */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F2F2EB;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8C8B8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8E8E68;
+}

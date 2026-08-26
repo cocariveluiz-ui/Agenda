@@ -1,0 +1,6 @@
+{
+  "name": "Organizador Bíblico & RJM",
+  "description": "Aplicativo para organização de estudos bíblicos, teologia, livros auxiliares e acompanhamento de Reuniões de Jovens e Menores (RJM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
